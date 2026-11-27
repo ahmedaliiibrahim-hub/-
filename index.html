@@ -7,6 +7,13 @@
 <meta name="description" content="إعمار للمقاولات العامة والتوريدات – القاهرة، مصر. تشطيبات داخلية بمختلف أنواعها مع تخصص مميز في أعمال الرخام والجرانيت. اطلب عرض سعر الآن.">
 <meta name="keywords" content="إعمار للمقاولات, تشطيبات داخلية, أعمال الرخام, رخام القاهرة, تركيب رخام, جرانيت, تشطيب شقق, تشطيب فلل, Emaar General Contracting, marble works Cairo, interior finishing Egypt">
 <meta name="theme-color" content="#20201D">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="إعمار">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="application-name" content="إعمار">
 <meta name="robots" content="index, follow">
 <!-- غيّر الرابط التالي إلى دومين الموقع الفعلي -->
 <link rel="canonical" href="https://www.example.com/">
@@ -470,6 +477,20 @@ a.cc:hover{border-color:var(--gold);transform:translateY(-4px)}
   .intro-img::after{display:none}
   .lb .pv,.lb .nx{top:auto;bottom:20px;margin:0}
 }
+/* app / safe areas */
+.hdr{padding-top:env(safe-area-inset-top,0);height:calc(var(--hh) + env(safe-area-inset-top,0px))}
+.drawer{padding-top:calc(26px + env(safe-area-inset-top,0px));padding-bottom:calc(26px + env(safe-area-inset-bottom,0px))}
+.wa{bottom:calc(24px + env(safe-area-inset-bottom,0px))}
+.totop{bottom:calc(24px + env(safe-area-inset-bottom,0px))}
+.fbot{padding-bottom:calc(24px + env(safe-area-inset-bottom,0px))}
+@media (display-mode:standalone){body{overscroll-behavior-y:none}}
+.inst{position:fixed;inset-inline:16px;bottom:calc(92px + env(safe-area-inset-bottom,0px));z-index:70;max-width:420px;margin-inline:auto;background:var(--ink);color:var(--ivory);border:1px solid var(--gold);padding:18px 20px;display:none;gap:14px;align-items:center;box-shadow:0 20px 50px -20px rgba(0,0,0,.6)}
+.inst.on{display:flex;animation:viewIn .5s var(--ease)}
+.inst img{width:46px;height:46px;flex-shrink:0}
+.inst div{flex:1;font-size:14px;line-height:1.6}
+.inst b{display:block;color:var(--gold);font-weight:500;font-size:15px}
+.inst .x{background:none;border:0;color:var(--ivory);opacity:.6;cursor:pointer;font-size:20px;padding:4px 8px;align-self:flex-start}
+.inst .btn{padding:9px 16px;font-size:13.5px}
 @media print{.hdr,.wa,.totop,.drawer{display:none}}
 </style>
 </head>
@@ -804,6 +825,12 @@ a.cc:hover{border-color:var(--gold);transform:translateY(-4px)}
 </footer>
 
 <a class="wa" id="waFloat" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" data-ic="wa"></svg><span class="tip" data-i18n="chatWa">تحدث معنا عبر واتساب</span></a>
+<div class="inst" id="inst" role="dialog" aria-live="polite">
+  <img src="icons/icon-192.png" alt="">
+  <div><b data-i18n="instT">ثبّت تطبيق إعمار</b><span id="instMsg"></span></div>
+  <button class="btn" type="button" id="instBtn" data-i18n="instBtn">تثبيت</button>
+  <button class="x" type="button" id="instX" aria-label="Close">×</button>
+</div>
 <button class="totop" id="toTop" type="button" aria-label="Top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button>
 
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Gallery">
@@ -1013,6 +1040,7 @@ ar:{
   ph_phone:"يُضاف رقم الهاتف", ph_email:"يُضاف البريد الإلكتروني", ph_hours:"تُضاف مواعيد العمل",
   ctaT:"لنبدأ مشروعك القادم", ctaP:"شاركنا تفاصيل مشروعك، ودعنا نحوّل رؤيتك إلى تشطيب يليق بالمكان.",
   footP:"تشطيبات داخلية بمختلف أنواعها، مع تخصص مميز في أعمال الرخام.", footLinks:"روابط سريعة", footContact:"بيانات التواصل", footLoc:"القاهرة – جمهورية مصر العربية", rights:"جميع الحقوق محفوظة",
+  instT:"ثبّت تطبيق إعمار", instBtn:"تثبيت", instAnd:"أضِف التطبيق إلى شاشتك الرئيسية للوصول السريع.", instIos:"اضغط زر المشاركة ⬆︎ ثم «إضافة إلى الشاشة الرئيسية».", installApp:"تثبيت التطبيق",
   msgQuote:"طلب عرض سعر — موقع إعمار", msgContact:"رسالة من موقع إعمار",
   metaDesc:"إعمار للمقاولات العامة والتوريدات – القاهرة، مصر. تشطيبات داخلية بمختلف أنواعها مع تخصص مميز في أعمال الرخام والجرانيت.",
   titleSuffix:"إعمار للمقاولات العامة والتوريدات", titleHome:"إعمار للمقاولات العامة والتوريدات | تشطيبات داخلية وأعمال الرخام – القاهرة"
@@ -1065,6 +1093,7 @@ en:{
   ph_phone:"Phone number to be added", ph_email:"Email to be added", ph_hours:"Hours to be added",
   ctaT:"Let's Start Your Next Project", ctaP:"Share your project details and let us turn your vision into a finish worthy of the space.",
   footP:"Interior finishing of every kind, with a distinctive specialty in marble works.", footLinks:"Quick Links", footContact:"Contact Details", footLoc:"Cairo, Egypt", rights:"All rights reserved",
+  instT:"Install the Emaar app", instBtn:"Install", instAnd:"Add the app to your home screen for quick access.", instIos:"Tap the Share button ⬆︎ then “Add to Home Screen”.", installApp:"Install app",
   msgQuote:"Quotation Request — Emaar Website", msgContact:"Message from Emaar Website",
   metaDesc:"Emaar General Contracting & Supplies – Cairo, Egypt. Interior finishing of every kind with a distinctive specialty in marble and granite works.",
   titleSuffix:"Emaar General Contracting & Supplies", titleHome:"Emaar General Contracting & Supplies | Interior Finishing & Marble Works – Cairo"
@@ -1405,6 +1434,24 @@ async function submitForm(form, via){
   done(form);
 }
 
+/* ===================== App install (PWA) ===================== */
+let deferredPrompt = null;
+const isStandalone = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+const isIOS = () => /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+function dismissed(){ try { return localStorage.getItem('emaar_inst_x') === '1'; } catch(e){ return false; } }
+function showInstall(){
+  if (isStandalone() || dismissed()) return;
+  const ios = isIOS() && !deferredPrompt;
+  $('#instMsg').textContent = t(ios ? 'instIos' : 'instAnd');
+  $('#instBtn').style.display = ios ? 'none' : '';
+  $('#inst').classList.add('on');
+}
+window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); deferredPrompt = e; setTimeout(showInstall, 4000); });
+window.addEventListener('appinstalled', () => { $('#inst').classList.remove('on'); deferredPrompt = null; });
+if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+  window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
+}
+
 /* ===================== Init ===================== */
 document.addEventListener('DOMContentLoaded', () => {
   $('#yr').textContent = new Date().getFullYear();
@@ -1441,6 +1488,9 @@ document.addEventListener('DOMContentLoaded', () => {
     const b = e.target.closest('[data-reset]'); if (!b) return;
     const f = $('#' + b.dataset.reset); f.reset(); f.style.display = ''; b.closest('.f-ok').classList.remove('on');
   });
+  $('#instX').addEventListener('click', () => { $('#inst').classList.remove('on'); try { localStorage.setItem('emaar_inst_x','1'); } catch(e){} });
+  $('#instBtn').addEventListener('click', async () => { if (!deferredPrompt) return; deferredPrompt.prompt(); await deferredPrompt.userChoice; deferredPrompt = null; $('#inst').classList.remove('on'); });
+  if (isIOS() && !isStandalone()) setTimeout(showInstall, 5000);
   applyLang();
 });
 </script>

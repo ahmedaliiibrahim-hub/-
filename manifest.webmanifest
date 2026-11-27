@@ -1,0 +1,25 @@
+{
+  "id": "./",
+  "name": "إعمار للمقاولات العامة والتوريدات",
+  "short_name": "إعمار",
+  "description": "تشطيبات داخلية بمختلف أنواعها مع تخصص مميز في أعمال الرخام – القاهرة، مصر.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#20201D",
+  "theme_color": "#20201D",
+  "categories": ["business", "lifestyle"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "اطلب عرض سعر", "short_name": "عرض سعر", "url": "./#/quote", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "معرض المشروعات", "short_name": "المشروعات", "url": "./#/projects", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "تواصل معنا", "short_name": "تواصل", "url": "./#/contact", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}

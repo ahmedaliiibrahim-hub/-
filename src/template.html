@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>template</title>
+<meta name="description" content=""><meta property="og:locale" content="ar_EG"><meta property="og:title" content=""><meta property="og:description" content="">
+<link rel="stylesheet" href="/-/assets/site.css?v=aee01fe6"></head>
+<body data-page="__PAGE__">
+
+<a href="#main" class="sr" data-i18n="skip">انتقل إلى المحتوى</a>
+
+<!-- ================= HEADER ================= -->
+<header class="hdr" id="hdr">
+  <div class="wrap">
+    <a href="#" data-k="home" class="logo" aria-label="Emaar">
+      <span class="logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="#B69B78" stroke-width="1.4"><path d="M5 4h14M5 12h11M5 20h14M5 4v16"/></svg></span>
+      <span class="logo-txt"><b data-i18n="brand">إعمار</b><small>General Contracting &amp; Supplies</small></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="main"></nav>
+    <div class="hdr-act">
+      <a class="lang" id="langBtn" hreflang="en" aria-label="Switch language">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg>
+        <span data-i18n="langSwitch">English</span>
+      </a>
+      <a href="#" data-k="quote" class="btn sm" data-i18n="ctaQuote">اطلب عرض سعر</a>
+      <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 7h18M3 12h18M9 17h12"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer" id="drawer" aria-hidden="true">
+  <div class="top">
+    <a href="#" data-k="home" class="logo"><span class="logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="#B69B78" stroke-width="1.4"><path d="M5 4h14M5 12h11M5 20h14M5 4v16"/></svg></span><span class="logo-txt"><b data-i18n="brand">إعمار</b></span></a>
+    <button class="x" id="drawerX" type="button" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+  <nav id="mnav"></nav>
+  <div class="bot">
+    <a href="#" data-k="quote" class="btn" data-i18n="ctaQuote">اطلب عرض سعر</a>
+    <button class="btn ghost" type="button" id="langBtn2" data-i18n="langSwitch">English</button>
+  </div>
+</div>
+
+<main id="main">
+
+<!-- ================= HOME ================= -->
+<section class="view" data-view="home">
+  <div class="hero">
+    <div class="mb dark" data-mb="nero" data-seed="7" data-img-key="hero"></div>
+    <div class="hero-frame"></div>
+    <div class="wrap">
+      <div class="eyebrow" data-i18n="heroEyebrow">فخامة الرخام • دقة التنفيذ</div>
+      <h1 data-i18n-html="heroTitle">تشطيبات داخلية<br>وأعمال <em>رخام</em> في القاهرة</h1>
+      <p class="lead" data-i18n="heroLead"></p>
+      <div class="hero-cta">
+        <a href="#" data-k="quote" class="btn"><span data-i18n="ctaQuote">اطلب عرض سعر</span><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+        <a href="#" data-k="projects" class="btn ghost" data-i18n="ctaWorks">شاهد أعمالنا</a>
+      </div>
+    </div>
+    <div class="hero-side">Cairo — Egypt</div>
+    <div class="scroll-ind" aria-hidden="true"></div>
+  </div>
+
+  <section class="sec">
+    <div class="wrap split">
+      <div class="intro-img rv">
+        <div class="mb" data-mb="calacatta" data-seed="3" data-img-key="intro"></div>
+        <div class="intro-badge"><b data-i18n="badgeT">تخصص في الرخام</b><span data-i18n="badgeS">من اختيار الخامة حتى التلميع النهائي</span></div>
+      </div>
+      <div class="rv d1">
+        <div class="sh" style="margin-bottom:24px"><span class="k" data-i18n="aboutK">عن إعمار</span><h2 data-i18n="introT"></h2></div>
+        <div class="prose"><p data-i18n="introP1"></p><p data-i18n="introP2"></p></div>
+        <ul class="ticks" id="introTicks"></ul>
+        <a href="#" data-k="about" class="link"><span data-i18n="moreAbout">تعرّف علينا أكثر</span><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec beige">
+    <div class="wrap">
+      <div class="sh c rv"><span class="k" data-i18n="servicesK">خدماتنا</span><h2 data-i18n="servicesT"></h2><p data-i18n="servicesS"></p></div>
+      <div class="grid g3" id="homeServices"></div>
+    </div>
+  </section>
+
+  <section class="sec dark mfeat">
+    <div class="wrap split">
+      <div class="rv">
+        <div class="sh" style="margin-bottom:26px"><span class="k" data-i18n="marbleK">تخصصنا</span><h2 data-i18n="marbleFeatT"></h2><p data-i18n="marbleFeatP"></p></div>
+        <ul class="ticks" id="marbleTicks" style="color:rgba(248,247,243,.85)"></ul>
+        <a href="#" data-k="marble" class="btn"><span data-i18n="ctaMarble">استكشف أعمال الرخام</span><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="rv d2">
+        <div class="swatches" id="homeSwatches"></div>
+        <p class="note" style="margin-top:44px" data-i18n="swNote"></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap" class="rv">
+        <div class="sh" style="margin-bottom:40px"><span class="k" data-i18n="projectsK">أعمالنا</span><h2 data-i18n="projectsT"></h2></div>
+        <a href="#" data-k="projects" class="link" style="margin-bottom:46px"><span data-i18n="allProjects">كل المشروعات</span><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="pgrid" id="homeProjects"></div>
+    </div>
+  </section>
+
+  <section class="sec dark">
+    <div class="wrap">
+      <div class="sh c rv"><span class="k" data-i18n="processK">طريقة العمل</span><h2 data-i18n="processT"></h2></div>
+      <div class="steps rv d1" id="homeSteps"></div>
+    </div>
+  </section>
+
+  <section class="sec beige">
+    <div class="wrap">
+      <div class="sh c rv"><span class="k" data-i18n="whyK">لماذا إعمار؟</span><h2 data-i18n="whyT"></h2></div>
+      <div class="grid g3" id="homeWhy"></div>
+    </div>
+  </section>
+
+  <div class="cta-slot"></div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section class="view" data-view="about">
+  <div class="phero"><div class="mb dark" data-mb="nero" data-seed="11"></div><div class="wrap"><div class="crumb"><a href="#" data-k="home" data-i18n="nav_home">الرئيسية</a><span>/</span><span data-i18n="nav_about">من نحن</span></div><h1 data-i18n="nav_about">من نحن</h1><p data-i18n="aboutHeroP"></p></div></div>
+  <section class="sec">
+    <div class="wrap split">
+      <div class="rv">
+        <div class="sh" style="margin-bottom:24px"><span class="k" data-i18n="aboutK">عن إعمار</span><h2 data-i18n="aboutT"></h2></div>
+        <div class="prose"><p data-i18n="aboutP1"></p><p data-i18n="aboutP2"></p><p data-i18n="aboutP3"></p></div>
+      </div>
+      <div class="intro-img rv d1"><div class="mb" data-mb="crema" data-seed="5" data-img-key="about"></div></div>
+    </div>
+    <div class="wrap"><div class="facts-strip" id="factsStrip"></div></div>
+  </section>
+  <section class="sec beige">
+    <div class="wrap">
+      <div class="sh c rv"><span class="k" data-i18n="vmK">رؤيتنا ورسالتنا</span><h2 data-i18n="vmT"></h2></div>
+      <div class="grid g3" id="vmCards"></div>
+    </div>
+  </section>
+  <div class="cta-slot"></div>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section class="view" data-view="services">
+  <div class="phero"><div class="mb dark" data-mb="nero" data-seed="21"></div><div class="wrap"><div class="crumb"><a href="#" data-k="home" data-i18n="nav_home">الرئيسية</a><span>/</span><span data-i18n="nav_services">خدماتنا</span></div><h1 data-i18n="nav_services">خدماتنا</h1><p data-i18n="servicesS"></p></div></div>
+  <section class="sec">
+    <div class="wrap"><div class="grid g3" id="allServices"></div></div>
+  </section>
+  <section class="sec white">
+    <div class="wrap">
+      <div class="sh rv"><span class="k" data-i18n="byTypeK">حسب نوع المشروع</span><h2 data-i18n="byTypeT">تشطيب حسب نوع المساحة</h2></div>
+      <div class="grid g4" id="byType"></div>
+    </div>
+  </section>
+  <section class="sec beige">
+    <div class="wrap">
+      <div class="sh c rv"><span class="k" data-i18n="processK">طريقة العمل</span><h2 data-i18n="processT"></h2></div>
+      <div class="steps rv" id="svcSteps"></div>
+    </div>
+  </section>
+  <div class="cta-slot"></div>
+</section>
+
+<!-- ================= MARBLE ================= -->
+<section class="view" data-view="marble">
+  <div class="phero"><div class="mb dark" data-mb="nero" data-seed="31"></div><div class="wrap"><div class="crumb"><a href="#" data-k="home" data-i18n="nav_home">الرئيسية</a><span>/</span><span data-i18n="nav_marble">أعمال الرخام</span></div><h1 data-i18n="nav_marble">أعمال الرخام</h1><p data-i18n="marbleHeroP"></p></div></div>
+  <section class="sec">
+    <div class="wrap">
+      <div class="sh rv"><span class="k" data-i18n="appsK">التطبيقات</span><h2 data-i18n="appsT"></h2><p data-i18n="appsS"></p></div>
+      <div class="grid g3" id="marbleApps"></div>
+    </div>
+  </section>
+  <section class="sec beige">
+    <div class="wrap">
+      <div class="sh rv"><span class="k" data-i18n="matK">الخامات</span><h2 data-i18n="matT"></h2><p data-i18n="matS"></p></div>
+      <div class="mswatches" id="marbleMats"></div>
+      <p class="note" data-i18n="swNote"></p>
+    </div>
+  </section>
+  <section class="sec">
+    <div class="wrap">
+      <div class="sh rv"><span class="k" data-i18n="finK">التشطيب السطحي</span><h2 data-i18n="finT"></h2></div>
+      <div class="grid g2" id="marbleFins"></div>
+    </div>
+  </section>
+  <section class="sec dark">
+    <div class="wrap">
+      <div class="sh c rv"><span class="k" data-i18n="mStepsK">مراحل التنفيذ</span><h2 data-i18n="mStepsT"></h2></div>
+      <div class="steps rv" id="marbleSteps"></div>
+    </div>
+  </section>
+  <div class="cta-slot"></div>
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<section class="view" data-view="projects">
+  <div class="phero"><div class="mb dark" data-mb="nero" data-seed="41"></div><div class="wrap"><div class="crumb"><a href="#" data-k="home" data-i18n="nav_home">الرئيسية</a><span>/</span><span data-i18n="nav_projects">معرض المشروعات</span></div><h1 data-i18n="nav_projects">معرض المشروعات</h1><p data-i18n="projectsHeroP"></p></div></div>
+  <section class="sec">
+    <div class="wrap">
+      <div class="filters" id="filters" role="tablist"></div>
+      <div class="pgrid" id="allProjects"></div>
+    </div>
+  </section>
+  <div class="cta-slot"></div>
+</section>
+
+<!-- ================= PROJECT DETAIL ================= -->
+<section class="view" data-view="project">
+  <div class="phero"><div class="mb dark" data-mb="nero" data-seed="51"></div><div class="wrap"><div class="crumb"><a href="#" data-k="home" data-i18n="nav_home">الرئيسية</a><span>/</span><a href="#" data-k="projects" data-i18n="nav_projects">معرض المشروعات</a><span>/</span><span id="pdCrumb"></span></div><h1 id="pdTitle"></h1><p id="pdCat"></p></div></div>
+  <section class="sec">
+    <div class="wrap" id="pdWrap"></div>
+  </section>
+  <div class="cta-slot"></div>
+</section>
+
+<!-- ================= DETAIL (service / marble subpage) ================= -->
+<section class="view" data-view="detail">
+  <div class="phero"><div class="mb dark" data-mb="nero" data-seed="57" id="dtHeroMb"></div><div class="wrap"><div class="crumb" id="dtCrumb"></div><h1 id="dtH1"></h1><p id="dtIntro"></p></div></div>
+  <section class="sec">
+    <div class="wrap split">
+      <div class="rv">
+        <div class="sh" style="margin-bottom:22px"><span class="k" id="dtScopeK"></span><h2 id="dtScopeT"></h2></div>
+        <div class="prose" id="dtBody"></div>
+        <ul class="ticks" id="dtPoints"></ul>
+        <a href="#" data-k="quote" class="btn dark"><span data-i18n="ctaQuote">اطلب عرض سعر</span></a>
+      </div>
+      <div class="intro-img rv d1"><div class="mb" id="dtImg"></div></div>
+    </div>
+  </section>
+  <section class="sec dark">
+    <div class="wrap">
+      <div class="sh c rv"><span class="k" data-i18n="processK">طريقة العمل</span><h2 id="dtStepsT"></h2></div>
+      <div class="steps rv" id="dtSteps"></div>
+    </div>
+  </section>
+  <section class="sec beige">
+    <div class="wrap split" style="align-items:start">
+      <div class="sh rv"><span class="k" data-i18n="faqK">أسئلة شائعة</span><h2 id="dtFaqT"></h2><p data-i18n="faqS"></p></div>
+      <div class="faq rv d1" id="dtFaq"></div>
+    </div>
+  </section>
+  <section class="sec">
+    <div class="wrap">
+      <div class="sh rv"><span class="k" data-i18n="relatedK">خدمات مرتبطة</span><h2 data-i18n="relatedT">قد يهمك أيضاً</h2></div>
+      <div class="grid g3" id="dtRelated"></div>
+    </div>
+  </section>
+  <div class="cta-slot"></div>
+</section>
+
+<!-- ================= 404 ================= -->
+<section class="view" data-view="notfound">
+  <div class="phero" style="min-height:70vh;display:flex;align-items:center"><div class="mb dark" data-mb="nero" data-seed="99"></div><div class="wrap"><h1 data-i18n="nfT">الصفحة غير موجودة</h1><p data-i18n="nfP" style="margin-bottom:28px"></p><a href="#" data-k="home" class="btn" data-i18n="nav_home">الرئيسية</a></div></div>
+</section>
+
+<!-- ================= WHY ================= -->
+<section class="view" data-view="why">
+  <div class="phero"><div class="mb dark" data-mb="nero" data-seed="61"></div><div class="wrap"><div class="crumb"><a href="#" data-k="home" data-i18n="nav_home">الرئيسية</a><span>/</span><span data-i18n="nav_why">لماذا إعمار؟</span></div><h1 data-i18n="nav_why">لماذا إعمار؟</h1><p data-i18n="whyHeroP"></p></div></div>
+  <section class="sec">
+    <div class="wrap"><div class="grid g3" id="allWhy"></div></div>
+  </section>
+  <section class="sec beige">
+    <div class="wrap split" style="align-items:start">
+      <div class="sh rv"><span class="k" data-i18n="faqK">أسئلة شائعة</span><h2 data-i18n="faqT"></h2><p data-i18n="faqS"></p><a href="#" data-k="contact" class="btn dark" style="margin-top:26px" data-i18n="nav_contact">تواصل معنا</a></div>
+      <div class="faq rv d1" id="faq"></div>
+    </div>
+  </section>
+  <div class="cta-slot"></div>
+</section>
+
+<!-- ================= QUOTE ================= -->
+<section class="view" data-view="quote">
+  <div class="phero"><div class="mb dark" data-mb="nero" data-seed="71"></div><div class="wrap"><div class="crumb"><a href="#" data-k="home" data-i18n="nav_home">الرئيسية</a><span>/</span><span data-i18n="nav_quote">اطلب عرض سعر</span></div><h1 data-i18n="nav_quote">اطلب عرض سعر</h1><p data-i18n="quoteHeroP"></p></div></div>
+  <section class="sec">
+    <div class="wrap form-wrap">
+      <div class="form">
+        <form id="quoteForm" novalidate>
+          <div class="fgrid">
+            <div class="fld"><label for="q_name"><span data-i18n="f_name">الاسم</span> <span class="req">*</span></label><input id="q_name" name="name" autocomplete="name" required><div class="em" data-i18n="e_name"></div></div>
+            <div class="fld"><label for="q_phone"><span data-i18n="f_phone">رقم الهاتف / واتساب</span> <span class="req">*</span></label><input id="q_phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" dir="ltr" required><div class="em" data-i18n="e_phone"></div></div>
+            <div class="fld"><label for="q_email" data-i18n="f_email">البريد الإلكتروني</label><input id="q_email" name="email" type="email" autocomplete="email" dir="ltr"><div class="em" data-i18n="e_email"></div></div>
+            <div class="fld"><label for="q_loc" data-i18n="f_loc">موقع المشروع (المدينة / المنطقة)</label><input id="q_loc" name="location"></div>
+            <div class="fld"><label for="q_type"><span data-i18n="f_type">نوع المشروع</span> <span class="req">*</span></label><select id="q_type" name="type" required></select><div class="em" data-i18n="e_select"></div></div>
+            <div class="fld"><label for="q_state" data-i18n="f_state">حالة الوحدة</label><select id="q_state" name="state"></select></div>
+            <div class="fld"><label for="q_area" data-i18n="f_area">المساحة التقريبية (م²)</label><input id="q_area" name="area" inputmode="numeric" dir="ltr"></div>
+            <div class="fld"><label for="q_time" data-i18n="f_time">موعد البدء المتوقع</label><select id="q_time" name="time"></select></div>
+            <div class="fld full"><span class="lbl"><span data-i18n="f_services">الأعمال المطلوبة</span> <span class="req">*</span></span><div class="checks" id="q_services"></div><div class="em" data-i18n="e_services"></div></div>
+            <div class="fld full"><label for="q_msg" data-i18n="f_details">تفاصيل إضافية</label><textarea id="q_msg" name="details"></textarea></div>
+          </div>
+          <div class="f-actions">
+            <button type="submit" class="btn dark" id="qSubmit"><svg viewBox="0 0 24 24" fill="currentColor" data-ic="wa"></svg><span data-i18n="sendWa">إرسال عبر واتساب</span></button>
+            <button type="button" class="btn ghost" id="qEmail" data-i18n="sendMail">إرسال عبر البريد</button>
+          </div>
+          <p class="f-hint" data-i18n="formHint"></p>
+        </form>
+        <div class="f-ok" id="quoteOk">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+          <h3 data-i18n="okT">تم تجهيز طلبك</h3><p data-i18n="okP"></p>
+          <button class="btn ghost" type="button" data-reset="quoteForm" data-i18n="okNew">طلب جديد</button>
+        </div>
+      </div>
+      <aside class="aside">
+        <div class="mb dark" data-mb="nero" data-seed="77"></div>
+        <h3 data-i18n="qAsideT">كيف نُجهّز عرض السعر؟</h3>
+        <p data-i18n="qAsideP"></p>
+        <ol id="qAsideSteps"></ol>
+        <a class="btn" id="asideWa" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" data-ic="wa"></svg><span data-i18n="chatWa">تحدث معنا عبر واتساب</span></a>
+      </aside>
+    </div>
+  </section>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="view" data-view="contact">
+  <div class="phero"><div class="mb dark" data-mb="nero" data-seed="81"></div><div class="wrap"><div class="crumb"><a href="#" data-k="home" data-i18n="nav_home">الرئيسية</a><span>/</span><span data-i18n="nav_contact">تواصل معنا</span></div><h1 data-i18n="nav_contact">تواصل معنا</h1><p data-i18n="contactHeroP"></p></div></div>
+  <section class="sec">
+    <div class="wrap">
+      <div class="ccards" id="ccards"></div>
+      <div class="form-wrap">
+        <div class="form">
+          <form id="contactForm" novalidate>
+            <div class="sh" style="margin-bottom:28px"><h2 style="font-size:30px" data-i18n="cFormT">أرسل لنا رسالة</h2></div>
+            <div class="fgrid">
+              <div class="fld"><label for="c_name"><span data-i18n="f_name">الاسم</span> <span class="req">*</span></label><input id="c_name" name="name" autocomplete="name" required><div class="em" data-i18n="e_name"></div></div>
+              <div class="fld"><label for="c_phone"><span data-i18n="f_phone">رقم الهاتف / واتساب</span> <span class="req">*</span></label><input id="c_phone" name="phone" type="tel" dir="ltr" autocomplete="tel" required><div class="em" data-i18n="e_phone"></div></div>
+              <div class="fld full"><label for="c_email" data-i18n="f_email">البريد الإلكتروني</label><input id="c_email" name="email" type="email" dir="ltr" autocomplete="email"><div class="em" data-i18n="e_email"></div></div>
+              <div class="fld full"><label for="c_msg"><span data-i18n="f_message">رسالتك</span> <span class="req">*</span></label><textarea id="c_msg" name="message" required></textarea><div class="em" data-i18n="e_msg"></div></div>
+            </div>
+            <div class="f-actions">
+              <button type="submit" class="btn dark"><svg viewBox="0 0 24 24" fill="currentColor" data-ic="wa"></svg><span data-i18n="sendWa">إرسال عبر واتساب</span></button>
+              <button type="button" class="btn ghost" id="cEmail" data-i18n="sendMail">إرسال عبر البريد</button>
+            </div>
+          </form>
+          <div class="f-ok" id="contactOk">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+            <h3 data-i18n="okT2">شكراً لتواصلك</h3><p data-i18n="okP"></p>
+            <button class="btn ghost" type="button" data-reset="contactForm" data-i18n="okNew2">رسالة جديدة</button>
+          </div>
+        </div>
+        <div class="map" id="map"></div>
+      </div>
+    </div>
+  </section>
+</section>
+
+</main>
+
+<template id="ctaTpl">
+  <section class="cta">
+    <div class="mb dark" data-mb="nero" data-seed="91"></div>
+    <div class="wrap rv">
+      <h2 data-i18n="ctaT">لنبدأ مشروعك القادم</h2>
+      <p data-i18n="ctaP"></p>
+      <div class="row">
+        <a href="#" data-k="quote" class="btn" data-i18n="ctaQuote">اطلب عرض سعر</a>
+        <a class="btn ghost js-wa" target="_blank" rel="noopener" data-i18n="chatWa">تحدث معنا عبر واتساب</a>
+      </div>
+    </div>
+  </section>
+</template>
+
+<!-- ================= FOOTER ================= -->
+<footer class="ftr">
+  <div class="wrap fcols">
+    <div>
+      <a href="#" data-k="home" class="logo"><span class="logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="#B69B78" stroke-width="1.4"><path d="M5 4h14M5 12h11M5 20h14M5 4v16"/></svg></span><span class="logo-txt"><b data-i18n="brandFull">إعمار للمقاولات العامة والتوريدات</b><small>Emaar General Contracting &amp; Supplies</small></span></a>
+      <p data-i18n="footP"></p>
+      <div class="socials" id="socials"></div>
+    </div>
+    <div><h4 data-i18n="footLinks">روابط سريعة</h4><ul id="fLinks1"></ul></div>
+    <div><h4 data-i18n="nav_services">خدماتنا</h4><ul id="fLinks2"></ul></div>
+    <div><h4 data-i18n="footContact">بيانات التواصل</h4><ul class="cl" id="fContact"></ul></div>
+  </div>
+  <div class="wrap fbot"><span>© <span id="yr"></span> <span data-i18n="brandFull">إعمار للمقاولات العامة والتوريدات</span> — <span data-i18n="rights">جميع الحقوق محفوظة</span></span><span data-i18n="footLoc">القاهرة – جمهورية مصر العربية</span></div>
+</footer>
+
+<a class="wa" id="waFloat" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" data-ic="wa"></svg><span class="tip" data-i18n="chatWa">تحدث معنا عبر واتساب</span></a>
+<div class="inst" id="inst" role="dialog" aria-live="polite">
+  <img src="icons/icon-192.png" alt="">
+  <div><b data-i18n="instT">ثبّت تطبيق إعمار</b><span id="instMsg"></span></div>
+  <button class="btn" type="button" id="instBtn" data-i18n="instBtn">تثبيت</button>
+  <button class="x" type="button" id="instX" aria-label="Close">×</button>
+</div>
+<button class="totop" id="toTop" type="button" aria-label="Top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Gallery">
+  <button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <button class="pv" type="button" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <div class="lb-stage" id="lbStage"></div>
+  <button class="nx" type="button" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 5l7 7-7 7"/></svg></button>
+  <div class="cnt" id="lbCnt"></div>
+</div>
+
+<script src="/-/assets/site.js?v=aee01fe6"></script>
+</body>
+</html>

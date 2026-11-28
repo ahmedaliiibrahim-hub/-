@@ -80,6 +80,7 @@ def head(meta, lang, has_en):
 <title>{e(meta['title'])}</title>
 <meta name="description" content="{e(meta['desc'])}">
 <meta name="robots" content="{robots}">
+<meta name="google-site-verification" content="ZuSpOYqZhHGwpDWUDsmquyLCGhtywVTwGkUm2Fvcpqk">
 <link rel="canonical" href="{canon}">
 {alt}<meta property="og:type" content="website">
 <meta property="og:site_name" content="{'إعمار للمقاولات العامة والتوريدات' if lang == 'ar' else 'Emaar General Contracting & Supplies'}">
